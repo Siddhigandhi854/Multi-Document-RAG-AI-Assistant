@@ -1,0 +1,46 @@
+[
+  {
+    "question": "What is the annual leave allowance for employees?",
+    "expected_source": "leave_policy.docx",
+    "expected_answer_or_key_points": [
+      "24 days of annual leave per calendar year",
+      "pro-rated for part-time employees or mid-year joiners",
+      "maximum of 5 days can be carried forward to the next year"
+    ]
+  },
+  {
+    "question": "What is the probation period and the notice period?",
+    "expected_source": "employee_handbook.txt",
+    "expected_answer_or_key_points": [
+      "probation period of 3 months",
+      "notice period during probation is 1 week",
+      "notice period after confirmation is 30 days"
+    ]
+  },
+  {
+    "question": "What is the policy regarding remote work and work from home?",
+    "expected_source": "company_policy.pdf",
+    "expected_answer_or_key_points": [
+      "hybrid model is supported",
+      "up to 2 days of work from home per week",
+      "requires prior manager approval and core hours are 10 AM to 4 PM"
+    ]
+  },
+  {
+    "question": "What are the core working hours for employees?",
+    "expected_source": "company_policy.pdf",
+    "expected_answer_or_key_points": [
+      "core hours are 10:00 AM to 4:00 PM local time",
+      "employees must be reachable during these hours"
+    ]
+  },
+  {
+    "question": "Can I carry forward unused annual leave?",
+    "expected_source": "leave_policy.docx",
+    "expected_answer_or_key_points": [
+      "yes, up to 5 unused annual leave days can be carried forward",
+      "must be used by March 31st of the following year",
+      "remaining unused leave beyond 5 days will lapse"
+    ]
+  }
+]

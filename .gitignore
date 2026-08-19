@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Secrets
+.env
+
+# Vector store cache
+.faiss_store/
+faiss_index/
+
+# Streamlit temporary data and state
+.streamlit/
+
+# Local testing and execution logs
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary uploads / data
+data/
+uploads/
+temp/
